@@ -1,0 +1,22 @@
+db.clientes.insertMany([
+  { "nombre": "Ana", "edad": 28, "pais": "México", "compras": [120, 340, 560] },
+  { "nombre": "Carlos", "edad": 35, "pais": "México", "compras": [200, 150, 300] },
+  { "nombre": "Lucía", "edad": 22, "pais": "Guatemala", "compras": [500, 220, 100] },
+  { "nombre": "Pedro", "edad": 40, "pais": "México", "compras": [1000, 2000, 1500] },
+  { "nombre": "María", "edad": 30, "pais": "El Salvador", "compras": [300, 120, 50] },
+  { "nombre": "José", "edad": 27, "pais": "Honduras", "compras": [200, 400, 600] },
+  { "nombre": "Marta", "edad": 33, "pais": "México", "compras": [700, 800] },
+  { "nombre": "Raúl", "edad": 29, "pais": "Guatemala", "compras": [150, 250, 350] },
+  { "nombre": "Patricia", "edad": 41, "pais": "México", "compras": [900, 100, 500] },
+  { "nombre": "Fernando", "edad": 36, "pais": "El Salvador", "compras": [1200, 400] },
+  { "nombre": "Laura", "edad": 24, "pais": "México", "compras": [300, 450, 500] },
+  { "nombre": "Jorge", "edad": 39, "pais": "Honduras", "compras": [600, 300, 200] },
+  { "nombre": "Sofía", "edad": 31, "pais": "Guatemala", "compras": [800, 900, 1000] },
+  { "nombre": "Ricardo", "edad": 26, "pais": "México", "compras": [200, 500, 750] },
+  { "nombre": "Isabel", "edad": 34, "pais": "El Salvador", "compras": [350, 450, 550] },
+  { "nombre": "Andrés", "edad": 29, "pais": "México", "compras": [250, 400] },
+  { "nombre": "Paola", "edad": 38, "pais": "Guatemala", "compras": [100, 200, 300, 400] },
+  { "nombre": "Héctor", "edad": 27, "pais": "México", "compras": [650, 750] },
+  { "nombre": "Carmen", "edad": 42, "pais": "Honduras", "compras": [2000, 1000, 500] },
+  { "nombre": "Diego", "edad": 32, "pais": "México", "compras": [450, 550, 650] }
+]);

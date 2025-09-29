@@ -1,0 +1,11 @@
+# SO / editor
+.DS_Store
+Thumbs.db
+*.log
+
+# Node / Python (por si acaso)
+node_modules/
+__pycache__/
+
+# Docker: no subas datos locales del contenedor
+docker/data/
